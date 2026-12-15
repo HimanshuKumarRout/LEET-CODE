@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/HimanshuKumarRout/DSA/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/HimanshuKumarRout/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/HimanshuKumarRout/DSA/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/HimanshuKumarRout/DSA/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/HimanshuKumarRout/DSA/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/HimanshuKumarRout/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/HimanshuKumarRout/DSA/tree/master/0074-search-a-2d-matrix) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/HimanshuKumarRout/DSA/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/HimanshuKumarRout/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/HimanshuKumarRout/DSA/tree/master/0074-search-a-2d-matrix) |
 ## Prefix Sum
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/HimanshuKumarRout/DSA/tree/master/0054-spiral-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/HimanshuKumarRout/DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Trie
 |  |
